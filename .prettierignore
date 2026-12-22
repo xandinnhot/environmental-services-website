@@ -1,0 +1,9 @@
+node_modules
+.next
+.netlify
+package-lock.json
+supabase/config.jsonc
+tests/results
+artifacts
+playwright-report
+test-results

@@ -1,0 +1,14 @@
+.env*
+!.env.example
+node_modules/
+.next/
+.netlify/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+/supabase/.temp/
+next-env.d.ts
+artifacts/lighthouse-*.json

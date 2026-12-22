@@ -4,6 +4,8 @@
 
 Application full stack pour une activité brésilienne de conseil en environnement et d’ingénierie forestière. Elle réunit un catalogue public adaptatif et une interface d’administration pour gérer le contenu et les demandes de devis. L’interface est en portugais du Brésil.
 
+**Site en ligne :** [celadon-bonbon-4451ba.netlify.app](https://celadon-bonbon-4451ba.netlify.app/) · **Dépôt :** [GitHub](https://github.com/xandinnhot/environmental-services-website)
+
 ![Capture locale de la page d’accueil sur ordinateur](artifacts/portfolio/home-desktop.png)
 
 [Accueil sur mobile](artifacts/portfolio/home-mobile.png) · [Catalogue sur ordinateur](artifacts/portfolio/services-desktop.png) · [Formulaire sur mobile](artifacts/portfolio/service-request-mobile.png)

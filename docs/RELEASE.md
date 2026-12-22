@@ -6,7 +6,7 @@ The prepared local repository uses `main` and places the application at the repo
 
 - Description: Full-stack environmental services website with Next.js, TypeScript, Supabase and Playwright.
 - Suggested topics: `nextjs`, `typescript`, `supabase`, `postgresql`, `playwright`, `full-stack`.
-- The repository is `xandinnhot/environmental-services-website` on `main`, with commit `fd4f12a` pushed. It remains private pending the final visibility confirmation.
+- The repository is public at `xandinnhot/environmental-services-website` on `main`. The current local history was prepared with the GitHub no-reply commit address.
 - The requester confirmed client authorization for portfolio presentation. The public case study describes the work as a client project and does not disclose the family relationship. The workspace has no separate license file establishing rights to client copy, identity or imagery; the npm metadata's ISC label does not license those assets.
 - GitHub Actions completed successfully on the hosted Linux runner. The read-only workflow installed locked dependencies, checked types and lint, ran unit and PGlite tests, built production and ran the browser suite on Chromium. It has no deploy job or service credentials.
 

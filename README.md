@@ -4,6 +4,8 @@
 
 A full-stack website for a Brazilian environmental engineering practice. It pairs a responsive public service catalog with an administrative area for managing content and quote requests. The application interface is in Brazilian Portuguese.
 
+**Live site:** [celadon-bonbon-4451ba.netlify.app](https://celadon-bonbon-4451ba.netlify.app/) · **Repository:** [GitHub](https://github.com/xandinnhot/environmental-services-website)
+
 ![Local desktop screenshot of the environmental services home page](artifacts/portfolio/home-desktop.png)
 
 [Mobile homepage](artifacts/portfolio/home-mobile.png) · [Desktop service catalog](artifacts/portfolio/services-desktop.png) · [Mobile quote form](artifacts/portfolio/service-request-mobile.png)
@@ -24,7 +26,7 @@ Next.js App Router and React serve the public site and admin interface. TypeScri
 | `src/app/(publico)`          | Public routes, quote requests and editorial pages |
 | `src/app/admin`, `src/lib`   | Authorization, administration and data access     |
 | `supabase/migrations`        | Database schema, roles and access policies        |
-| `tests`, `.github/workflows` | Verification and proposed continuous integration  |
+| `tests`, `.github/workflows` | Verification and continuous integration           |
 | `artifacts/portfolio`        | Browser screenshots from a local production build |
 
 ## Run locally

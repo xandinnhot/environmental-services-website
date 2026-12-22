@@ -4,6 +4,8 @@
 
 Aplicação full stack para uma atividade brasileira de engenharia florestal e consultoria ambiental. Reúne um catálogo público responsivo e uma área administrativa para gerenciar conteúdo e solicitações de orçamento. A interface está em português do Brasil.
 
+**Site no ar:** [celadon-bonbon-4451ba.netlify.app](https://celadon-bonbon-4451ba.netlify.app/) · **Repositório:** [GitHub](https://github.com/xandinnhot/environmental-services-website)
+
 ![Captura local da página inicial em desktop](artifacts/portfolio/home-desktop.png)
 
 [Início no celular](artifacts/portfolio/home-mobile.png) · [Catálogo em desktop](artifacts/portfolio/services-desktop.png) · [Orçamento no celular](artifacts/portfolio/service-request-mobile.png)
@@ -19,13 +21,13 @@ Aplicação full stack para uma atividade brasileira de engenharia florestal e c
 
 Next.js App Router e React servem a interface pública e o painel. Server Actions em TypeScript validam gravações com Zod e consultam Supabase Auth, PostgreSQL e Storage. O repositório inclui migrations SQL, testes isolados em PostgreSQL com PGlite e testes no navegador com Playwright.
 
-| Caminho                      | Responsabilidade                                   |
-| ---------------------------- | -------------------------------------------------- |
-| `src/app/(publico)`          | Rotas públicas, orçamentos e páginas editoriais    |
-| `src/app/admin`, `src/lib`   | Autorização, administração e acesso aos dados      |
-| `supabase/migrations`        | Schema, papéis e políticas de acesso               |
-| `tests`, `.github/workflows` | Verificações e configuração de integração contínua |
-| `artifacts/portfolio`        | Capturas de navegador do build local de produção   |
+| Caminho                      | Responsabilidade                                 |
+| ---------------------------- | ------------------------------------------------ |
+| `src/app/(publico)`          | Rotas públicas, orçamentos e páginas editoriais  |
+| `src/app/admin`, `src/lib`   | Autorização, administração e acesso aos dados    |
+| `supabase/migrations`        | Schema, papéis e políticas de acesso             |
+| `tests`, `.github/workflows` | Verificações e integração contínua               |
+| `artifacts/portfolio`        | Capturas de navegador do build local de produção |
 
 ## Execução local
 

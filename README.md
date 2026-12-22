@@ -54,4 +54,4 @@ Playwright uses Edge on Windows and bundled Chromium on Linux. On Linux, install
 
 ## Portfolio and release status
 
-The screenshots use the existing design and local catalog. The hero artwork is illustrative. Client approval for public use of the name, copy and assets is pending. The local repository and hosting configuration are ready for review before publication. [Case study](docs/CASE-STUDY.md) · [Security audit](docs/AUDIT.md) · [Validation report](docs/PORTFOLIO-REPORT.pt-BR.md) · [Release checklist](docs/RELEASE.md)
+The screenshots use the existing design and local catalog. The hero artwork is illustrative. The requester confirmed client approval for public presentation. The repository and live site are public. [Case study](docs/CASE-STUDY.md) · [Security audit](docs/AUDIT.md) · [Validation report](docs/PORTFOLIO-REPORT.pt-BR.md) · [Release notes](docs/RELEASE.md)
